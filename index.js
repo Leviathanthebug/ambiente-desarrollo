@@ -1,6 +1,5 @@
 const { Command } = require('commander');
 
-// Configuración de constantes
 const COSTO_BASE = 50.00;
 const PESO_LIMITE = 5;
 const COSTO_EXCESO_PESO = 20.00;
@@ -9,7 +8,6 @@ const COSTO_KM_ADICIONAL = 10.00;
 const DIAS_PROCESAMIENTO = 2;
 const KM_POR_DIA = 100;
 
-// Crear el programa CLI
 const program = new Command();
 
 program
@@ -55,4 +53,5 @@ program
         console.log(`Costo total: L${costoTotal.toFixed(2)}`);
         console.log(`Fecha estimada de entrega: ${año}-${mes}-${dia}`);
     });
+
 program.parse(process.argv);
